@@ -1,0 +1,14 @@
+node_modules/
+.next/
+coverage/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.env*
+# Legt `next dev` selbst an
+AGENTS.md
+CLAUDE.md
+
+# Eigene Depotdaten gehören nie ins Repo
+/daten/*
+!/daten/LIESMICH.md

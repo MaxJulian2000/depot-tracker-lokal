@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Hell oder dunkel folgt der Einstellung des Systems. */
+:root {
+  color-scheme: light dark;
+  --grund: light-dark(#f3f4f6, #0f1113);
+  --karte: light-dark(#ffffff, #171a1e);
+  --text: light-dark(#16181b, #ecebe8);
+  --leise: light-dark(#5b6169, #9aa0a6);
+  --linie: light-dark(#d9dce1, #30363d);
+  --akzent: light-dark(#0f6e74, #8fa9d9);
+  --auf-akzent: light-dark(#ffffff, #0f1113);
+  --gewinn: light-dark(#1d7444, #5cc489);
+  --verlust: light-dark(#b3362d, #e5837b);
+  /* Linien im Diagramm: Depot, dann die Vergleiche. Kein Rot und Grün, die sagen Gewinn und Verlust. */
+  --reihe-1: light-dark(#2a78d6, #3987e5);
+  --reihe-2: light-dark(#eb6834, #d95926);
+  --reihe-3: light-dark(#1baf7a, #199e70);
+  --reihe-4: light-dark(#eda100, #c98500);
+}
+
+@theme inline {
+  --color-grund: var(--grund);
+  --color-karte: var(--karte);
+  --color-text: var(--text);
+  --color-leise: var(--leise);
+  --color-linie: var(--linie);
+  --color-akzent: var(--akzent);
+  --color-auf-akzent: var(--auf-akzent);
+  --color-gewinn: var(--gewinn);
+  --color-verlust: var(--verlust);
+}
+
+body {
+  background: var(--grund);
+  color: var(--text);
+  font: 100%/1.5 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--akzent);
+  outline-offset: 2px;
+}

@@ -1,0 +1,28 @@
+{
+  "freistellungsauftragEuro": 1000,
+  "kirchensteuerProzent": 0,
+  "vergleiche": [
+    {
+      "name": "Beispielindex",
+      "isin": "XX0000INDEX1"
+    }
+  ],
+  "fonds": {
+    "XX00000WELT1": {
+      "teilfreistellungProzent": 30,
+      "thesaurierend": true
+    },
+    "XX0000EUROP1": {
+      "teilfreistellungProzent": 30,
+      "thesaurierend": true
+    },
+    "XX0000ZINSE1": {
+      "teilfreistellungProzent": 0,
+      "thesaurierend": false
+    }
+  },
+  "ziel": {
+    "betragEuro": 100000,
+    "jahr": 2040
+  }
+}
